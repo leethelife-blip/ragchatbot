@@ -1,0 +1,9 @@
+streamlit
+langchain 
+langchain_groq
+langchain_classic
+python_dotenv
+langchain_community
+chromadb
+sentence-transformers
+pypdf
